@@ -15,10 +15,14 @@ cd a3-bank-account-fraud-demo
 pip3 install -r requirements.txt
 ```
 
-### uncompressed files to use as data sources
+### download data source from kaggle
 
 ```bash
-tar -xzf *.tar.gz
+curl -L -o bank-account-fraud-dataset-neurips-2022.zip https://www.kaggle.com/api/v1/datasets/download/sgpjesus/bank-account-fraud-dataset-neurips-2022
+```
+
+```bash
+unzip bank-account-fraud-dataset-neurips-2022.zip
 ```
 
 ## Run Demo
