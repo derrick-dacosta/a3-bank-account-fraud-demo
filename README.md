@@ -18,7 +18,7 @@ pip3 install -r requirements.txt
 ### uncompressed files to use as data sources
 
 ```bash
-unzip data_source.zip
+tar -xzf *.tar.gz
 ```
 
 ## Run Demo
