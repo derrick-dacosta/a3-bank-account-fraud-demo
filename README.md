@@ -12,10 +12,10 @@ cd a3-bank-account-fraud-demo
 ```
 
 ```bash
-pip install -r requirements.txt
+pip3 install -r requirements.txt
 ```
 
-### unzip compressed file to use data sources
+### uncompressed files to use as data sources
 
 ```bash
 unzip data_source.zip
